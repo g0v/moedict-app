@@ -15,8 +15,8 @@ android {
         applicationId "org.audreyt.dict.moe"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 70020
-        versionName "7.1.5"
+        versionCode 70021
+        versionName "7.1.6"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }
     aaptOptions {
