@@ -1,7 +1,7 @@
 {
 	"name": "moedict-app",
 	"private": true,
-	"version": "7.1.5",
+	"version": "7.1.6",
 	"type": "module",
 	"scripts": {
 		"postinstall": "git submodule update --init --depth 1",
@@ -24,10 +24,10 @@
 	"dependencies": {
 		"@capacitor/ios": "7.6.9",
 		"@capacitor/status-bar": "^7.0.6",
-		"fuse.js": "^7.1.0",
+		"fuse.js": "7.5.0",
 		"htmlparser2": "12.0.0",
-		"react": "^19.1.1",
-		"react-dom": "^19.1.1",
+		"react": "19.3.1",
+		"react-dom": "19.3.1",
 		"react-router-dom": "7.18.5"
 	},
 	"devDependencies": {

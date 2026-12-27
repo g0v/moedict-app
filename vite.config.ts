@@ -26,7 +26,8 @@ export default defineConfig({
     'import.meta.env.VITE_MOEDICT_OFFLINE_APP': JSON.stringify('1'),
   },
   resolve: {
-    dedupe: ['react', 'react-dom'],
+    // Keep the worker on the same search engine with or without a web checkout's node_modules.
+    dedupe: ['react', 'react-dom', 'fuse.js'],
   },
   build: {
     // Capacitor serves from local filesystem; use relative paths
